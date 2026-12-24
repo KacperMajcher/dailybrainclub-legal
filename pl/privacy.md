@@ -2,7 +2,7 @@
 
 Daily Brain Club · Ostatnia zmiana: 24 grudnia 2026 · [English](../privacy.html)
 
-Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który odpowiada za twoje dane (administrator). Kontakt: kjlabs.studio@gmail.com
+Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który odpowiada za twoje dane (administrator). Kontakt: kjlabs.studio@gmail.com, Grodzka 1, Kraków
 
 ## W skrócie
 

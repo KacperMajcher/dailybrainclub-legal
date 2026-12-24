@@ -4,7 +4,7 @@ Daily Brain Club · [Polski](pl/help.html)
 
 **My progress is gone.** Progress is saved on your phone. It comes back only from the phone's own backup. Signing in does not copy it to another phone.
 
-**My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. A game started before you signed in stays only on your phone.
+**My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. The first time you sign in on a phone, the games you already played that day count too. Other games played without an account stay only on your phone.
 
 **I have no lives.** One comes back every five hours. You can also use coins, watch an ad or earn a medal in practice.
 

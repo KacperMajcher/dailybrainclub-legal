@@ -2,7 +2,7 @@
 
 Daily Brain Club · Last updated: 24 December 2026 · [Polski](pl/privacy.html)
 
-Daily Brain Club is a puzzle game made by Kacper Majcher, an individual developer, who is responsible for your data (the controller). Contact: kjlabs.studio@gmail.com
+Daily Brain Club is a puzzle game made by Kacper Majcher, an individual developer, who is responsible for your data (the controller). Contact: kjlabs.studio@gmail.com, Grodzka 1, Kraków, Poland
 
 ## In short
 

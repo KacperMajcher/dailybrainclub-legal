@@ -4,7 +4,7 @@ Daily Brain Club · [English](../help.html)
 
 **Mój postęp zniknął.** Postęp zapisuje się na telefonie. Wróci tylko z kopii zapasowej telefonu. Logowanie nie przenosi go na inny telefon.
 
-**Nie widzę wyniku w rankingu.** Najpierw zaloguj się i wybierz pseudonim, potem otwórz Ranking z włączonym internetem. Wynik można wysłać jeszcze krótko po danym dniu, do około dwóch dni. Gra zaczęta przed zalogowaniem zostaje tylko na telefonie.
+**Nie widzę wyniku w rankingu.** Najpierw zaloguj się i wybierz pseudonim, potem otwórz Ranking z włączonym internetem. Wynik można wysłać jeszcze krótko po danym dniu, do około dwóch dni. Przy pierwszym logowaniu na telefonie liczą się też gry rozegrane wcześniej tego dnia. Inne gry bez konta zostają tylko na telefonie.
 
 **Nie mam żyć.** Jedno wraca co pięć godzin. Możesz też użyć monet, obejrzeć reklamę albo zdobyć medal w treningu.
 

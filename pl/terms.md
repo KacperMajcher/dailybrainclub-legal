@@ -2,7 +2,7 @@
 
 Daily Brain Club · Ostatnia zmiana: 24 grudnia 2026 · [English](../terms.html)
 
-Ten regulamin to umowa między tobą a Kacprem Majcherem, niezależnym twórcą („my”), dotycząca aplikacji Daily Brain Club. Kontakt: kjlabs.studio@gmail.com
+Ten regulamin to umowa między tobą a Kacprem Majcherem, niezależnym twórcą („my”), dotycząca aplikacji Daily Brain Club. Kontakt: kjlabs.studio@gmail.com, Grodzka 1, Kraków
 
 Korzystając z aplikacji, akceptujesz regulamin. Jeśli się nie zgadzasz, nie korzystaj z niej. Jeśli masz aplikację z App Store, obowiązuje też [standardowa licencja Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), a konto w sklepie i płatności podlegają warunkom Apple. Tak samo jest z Google Play i jego warunkami.
 
