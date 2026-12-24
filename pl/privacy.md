@@ -12,12 +12,14 @@ Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który 
 
 ## Co zostaje na telefonie
 
-Poziomy, ruchy, czasy, życia, monety, medale, seria, ustawienia i godzina przypomnienia. Przypomnienia tworzy telefon, my ich nie wysyłamy. Kopia zapasowa telefonu (iCloud lub Google) może obejmować te dane. Jeśli usuniesz aplikację bez kopii, postęp przepadnie i nie możemy go odtworzyć.
+Poziomy, ruchy, czasy, życia, monety, medale, seria, ustawienia i godzina przypomnienia. Przypomnienia tworzy telefon, my ich nie wysyłamy. Twoje ruchy trafiają na nasz serwer tylko tak, jak opisuje część „Ranking dnia”. Kopia zapasowa telefonu (iCloud lub Google) może obejmować te dane. Jeśli usuniesz aplikację bez kopii, postęp przepadnie i nie możemy go odtworzyć.
 
 ## Co aplikacja wysyła bez konta
 
 - **RevenueCat**, żeby sprawdzić i przywrócić Club: losowy identyfikator użytkownika, dane o urządzeniu, wersja systemu i aplikacji, kraj sklepu, zakupy Club i ich stan oraz adres IP podczas połączenia.
-- **Google AdMob i narzędzie zgód Google**, żeby pokazywać reklamy, ograniczać oszustwa i pamiętać twój wybór: adres IP i wynikająca z niego przybliżona lokalizacja, dane o urządzeniu, identyfikator reklamowy, jeśli na to pozwolisz, wyświetlone i kliknięte reklamy, diagnostyka i twoje decyzje o zgodzie.
+- **Google AdMob i narzędzie zgód Google**, w wersji darmowej, żeby pokazywać reklamy, ograniczać oszustwa i pamiętać twój wybór: adres IP i wynikająca z niego przybliżona lokalizacja, dane o urządzeniu, identyfikator reklamowy, jeśli na to pozwolisz, wyświetlone i kliknięte reklamy, diagnostyka i twoje decyzje o zgodzie.
+
+Gdy Club jest aktywny, aplikacja nie pokazuje reklam i o żadne nie prosi.
 
 Nie pozwalamy RevenueCat zbierać identyfikatorów reklamowych. Apple i Google przetwarzają też dane jako właściciele sklepów i systemów, z których korzystasz.
 
@@ -38,9 +40,14 @@ Gdy logujesz się przez Google lub Apple, nasz serwer zapisuje:
 - identyfikator konta oraz, jeśli przekaże je dostawca logowania, adres e-mail, imię i nazwisko i zdjęcie profilowe. Aplikacja nie prosi Apple o imię ani e-mail. Nie pokazuje i nie używa imienia ani zdjęcia,
 - pseudonim, który wybierzesz,
 - dla każdej gry rankingowej: datę, grę, ruchy, czas, medal i punkty,
-- pseudonimy, które zgłosisz, i zgłoszenia twojego. Nie mówimy drugiemu graczowi, kto je wysłał.
+- graczy, których zablokujesz: kto to, jaki pseudonim wtedy widziałeś i kiedy,
+- zgłoszenia, które wysyłasz, i zgłoszenia twojego pseudonimu: kto kogo zgłosił, zgłoszony pseudonim, daty i decyzję. Nie mówimy drugiemu graczowi, kto wysłał zgłoszenie.
 
-Inni zalogowani gracze widzą twój pseudonim, miejsce, punkty i czas. Nie widzą e-maila, imienia ani zdjęcia.
+Jak każdy serwer, dostaje też twój adres IP i podstawowe dane o urządzeniu, gdy aplikacja się z nim łączy.
+
+**Gry rozegrane bez konta.** Pierwsze konto, które dołączy do rankingu na telefonie (wybierając pseudonim albo logując się na konto, które już go ma), dostaje gry z tego dnia rozpoczęte na nim bez konta. Ich ruchy wysyłamy na serwer i liczą się w rankingu. Późniejsze gry bez konta i gry z innych dni zostają na telefonie.
+
+Inni zalogowani gracze widzą twój pseudonim, miejsce, punkty i czas. Nie widzą e-maila, imienia ani zdjęcia. Gracz, który cię zgłosi, przestaje widzieć twój pseudonim, dopóki cię nie odblokuje.
 
 Serwer prowadzi dla nas Supabase we Frankfurcie w Niemczech. Ruchy służą do sprawdzenia, czy wynik jest prawdziwy.
 
@@ -54,22 +61,29 @@ Adres e-mail i wiadomość przechowujemy tak długo, jak trzeba, żeby odpowiedz
 
 ## Dlaczego możemy używać danych
 
-- Umowa: ranking, konto i Club.
+- Umowa: ranking, konto, lista zablokowanych i Club.
 - Zgoda: reklamy i odczyt identyfikatorów z urządzenia tam, gdzie prawo wymaga zgody. Możesz ją wycofać w każdej chwili.
-- Uzasadniony interes: ograniczanie oszustw i nadużyć, bezpieczeństwo i odpowiedzi na wiadomości.
+- Uzasadniony interes: ograniczanie oszustw i nadużyć (w tym zgłoszenia i moderacja), bezpieczeństwo i odpowiedzi na wiadomości.
 - Obowiązek prawny: zapisy, które każe przechowywać prawo.
 
 Żeby grać, nie musisz podawać żadnych danych. Bez logowania nie ma rankingu.
 
 ## Kto dostaje dane i dokąd trafiają
 
-Supabase (serwer), RevenueCat (subskrypcje), Google (reklamy, logowanie, skrzynka) i Apple (logowanie, płatności). O użyciu części danych Google i Apple decydują samodzielnie. Te firmy mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach poza Europejskim Obszarem Gospodarczym. Supabase i RevenueCat stosują do tego standardowe klauzule umowne Komisji Europejskiej. Napisz do nas, jeśli chcesz dostać ich kopię.
+Supabase (serwer), RevenueCat (subskrypcje), Google (reklamy, logowanie, skrzynka) i Apple (logowanie, płatności). O użyciu części danych Google i Apple decydują samodzielnie. Te firmy mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach poza Europejskim Obszarem Gospodarczym. Supabase i RevenueCat stosują do tego standardowe klauzule umowne Komisji Europejskiej. Napisz do nas, jeśli chcesz dostać ich kopię. Przekazujemy dane tylko firmom, których warunki wymagają ochrony co najmniej takiej jak w tej polityce.
+
+## Jak je chronimy
+
+Aplikacja wysyła dane na nasz serwer tylko przez szyfrowane połączenie (HTTPS). Reguły bazy pozwalają graczowi czytać tylko ranking i własne dane. Poza Supabase, które prowadzi serwer, bazę może otworzyć tylko twórca aplikacji.
 
 Aplikacja nie ma naszej analityki ani narzędzia do zgłaszania awarii.
 
 ## Jak długo
 
-- Konto rankingowe, wyniki i zgłoszenia: do usunięcia konta.
+- Konto rankingowe, pseudonim, wyniki i lista zablokowanych: do usunięcia konta. Odblokowanie gracza usuwa ten wpis.
+- Zgłoszenie: do usunięcia konta przez zgłoszonego gracza. Jeśli to ty je wysłałeś i usuwasz swoje konto, zgłoszenie zostaje z pseudonimem, datami i decyzją, ale już bez ciebie.
+- Pseudonim, którego zakazaliśmy: zostaje na naszej liście zakazanych słów, bez powiązania z kontem.
+- Kopie bazy: przed zmianą na serwerze możemy skopiować bazę na komputer twórcy, żeby naprawić serwer, gdyby zmiana się nie powiodła. Usunięcie konta nie usuwa twoich danych z wcześniej zrobionych kopii; każdą kopię kasujemy w ciągu 30 dni od jej zrobienia.
 - Techniczne logi serwera: przez ograniczony czas ustalony przez Supabase.
 - Zapisy zakupów w RevenueCat: dopóki prowadzimy Club albo dopóki nie poprosisz o ich usunięcie. Apple i Google przechowują zapisy płatności według własnych zasad.
 - Dane reklamowe: według [zasad Google](https://policies.google.com/technologies/retention?hl=pl).
@@ -83,7 +97,7 @@ Konto usuniesz w aplikacji: Ranking, „Usuń konto”. [Pełna instrukcja](dele
 
 Możesz złożyć skargę do organu ochrony danych. W Polsce jest to [Prezes UODO](https://uodo.gov.pl).
 
-Nie podejmujemy automatycznych decyzji wywołujących skutki prawne. Serwer odrzuca wyniki niezgodne z zasadami gry. Możesz się [odwołać](rules.html).
+Nie podejmujemy automatycznych decyzji wywołujących skutki prawne. Serwer odrzuca wyniki niezgodne z zasadami gry i niedozwolone pseudonimy. Możesz się [odwołać](rules.html).
 
 ## Dzieci
 

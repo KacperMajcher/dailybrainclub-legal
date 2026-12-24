@@ -4,17 +4,21 @@ Daily Brain Club · [Polski](pl/help.html)
 
 **My progress is gone.** Progress is saved on your phone. It comes back only from the phone's own backup. Signing in does not copy it to another phone.
 
-**My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. The first time you sign in on a phone, the games you already played that day count too. Other games played without an account stay only on your phone.
+**My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. 
 
-**I have no lives.** One comes back every five hours. You can also use coins, watch an ad or earn a medal in practice.
+**Do games played without an account count?** Only once. The first account that joins the ranking on a phone (by choosing a nickname, or by signing in with an account that already has one) gets that day's games started there without an account. Their moves are sent to the server and they count in the ranking. Later games without an account and other days stay on your phone.
+
+**How do I unblock a player?** Open Ranking, scroll to "Blocked players" and tap "Unblock". Reporting a nickname blocks that player for you until you do this.
+
+**I have no lives.** One comes back every five hours. You can also use coins, watch an ad or earn a medal in practice. With Club, lives are unlimited.
 
 **I paid and Club is off.** Check that you use the same App Store or Google Play account, then tap Profile, Settings, "Restore purchases". A pending payment turns Club on when the store confirms it.
 
-**How do I cancel Club?** In the [App Store](https://apps.apple.com/account/subscriptions) or [Google Play](https://play.google.com/store/account/subscriptions), at least 24 hours before the renewal.
+**How do I cancel Club?** In the [App Store](https://apps.apple.com/account/subscriptions) or [Google Play](https://play.google.com/store/account/subscriptions), before the trial or period ends. In the App Store, do it at least 24 hours before.
 
 **I want a refund.** Ask [Apple](https://reportaproblem.apple.com) or [Google](https://support.google.com/googleplay/answer/2479637), who took the payment.
 
-**The ad did not play or I got no reward.** Ads are not always available. A life needs an ad watched to the end. Try again later.
+**The ad did not play or I got no reward.** With Club there are no ads: the reward comes at once. In the free version ads are not always available. A life needs an ad watched to the end. Try again later.
 
 **How do I change my nickname?** Open Ranking and tap "Change nickname".
 

@@ -24,20 +24,20 @@ You have up to five lives for levels. A level finished without a medal costs one
 
 The daily ranking needs a sign-in with Google or Apple and a public nickname. Everyone gets the same puzzles that day. The server checks the moves and may reject a result that breaks the rules of the game or arrives too late. There are no prizes.
 
-The nickname and fair play follow our [community rules](rules.html), which are part of these terms. If you break them, we may change or remove a nickname, remove a result or, in serious or repeated cases, an account. We tell you why when we can reach you. You can appeal by email.
+The nickname and fair play follow our [community rules](rules.html), which are part of these terms. If you break them, we may hide and ban a nickname, remove a result or, in serious or repeated cases, an account. We tell you why when we can reach you. You can appeal by email.
 
 You can delete your account at any time: Ranking, "Delete account". See the [instructions](delete-account.html).
 
 ## Ads
 
-The free version shows ads from Google AdMob, including full-screen ads between games. Some ads are optional and give a reward: extra moves, going back in time in Dodge, or one life. A life is added only when the ad network confirms the reward. An ad may be unavailable.
+The free version shows ads from Google AdMob, including full-screen ads between games. In the free version some ads are optional and give a reward: extra moves in the daily five, going back in time in Dodge, or one life. A life is added only when the ad network confirms the reward. An ad may be unavailable.
 
 ## Club
 
-Club is an optional subscription. It gives unlimited lives for levels, unlimited practice, the archive of daily fives, three free move packs a day in the daily five and no full-screen ads between games. It gives no ranking points. The daily five stays free.
+Club is an optional subscription. It gives unlimited lives for levels, unlimited practice, the archive of daily fives and no ads at all. What a rewarded ad gives in the free version (extra moves in the daily five, going back in Dodge) you get at once, with no ad, under the same game rules. Club gives no ranking points. The daily five stays free.
 
 - Before you buy, the store shows the price, the period and any free trial. The trial is for people the store considers eligible, usually once per person.
-- The subscription renews automatically, and the store charges you, until you cancel. Cancel at least 24 hours before the period or trial ends, in your App Store or Google Play subscription settings. Club then works until the end of the period you paid for.
+- The subscription renews automatically, and the store charges you, until you cancel. To avoid the next charge, cancel before the period or trial ends (in the App Store at least 24 hours before), in your App Store or Google Play subscription settings. Club then works until the end of the period you paid for.
 - The store tells you in advance about a price increase and asks for your agreement where that is required.
 - "Restore purchases" brings Club back on the same store account.
 - Deleting the app or your ranking account does not cancel the subscription.

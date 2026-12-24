@@ -22,7 +22,7 @@ Play your own games. Don't use bots, a changed app, fake results or several acco
 
 ## Report a nickname or a result
 
-Tap the flag next to a nickname in the ranking. You stop seeing that player's nicknames right away, also if they choose a new one, and the player does not learn who reported them. To report a result, or if you don't have the app, write to kjlabs.studio@gmail.com with the nickname and the day of the ranking. A person reads every report. We may change or remove the nickname, remove the result or, in serious or repeated cases, delete the account.
+Tap the flag next to a nickname in the ranking. This sends a report and blocks that player for you: you don't see their nicknames, also new ones, until you unblock them (Ranking, "Blocked players"). Their place, points and time stay in the table. What we decide about the report does not change your block. The player does not learn who reported them. To report a result, or if you don't have the app, write to kjlabs.studio@gmail.com with the nickname and the day of the ranking. A person reads every report. We may hide the nickname from everyone and ban it, remove the result or, in serious or repeated cases, delete the account.
 
 ## Appeal
 

@@ -24,20 +24,20 @@ Na poziomy masz do pięciu żyć. Poziom ukończony bez medalu zabiera jedno ży
 
 Ranking dnia wymaga logowania przez Google lub Apple i publicznego pseudonimu. Danego dnia wszyscy dostają te same plansze. Serwer sprawdza ruchy i może odrzucić wynik niezgodny z zasadami gry lub wysłany za późno. Nie ma nagród.
 
-Pseudonim i uczciwą grę opisują [zasady społeczności](rules.html), które są częścią regulaminu. Gdy je złamiesz, możemy zmienić lub usunąć pseudonim, usunąć wynik, a w poważnych lub powtarzających się przypadkach konto. Jeśli możemy się z tobą skontaktować, podamy powód. Możesz odwołać się mailem.
+Pseudonim i uczciwą grę opisują [zasady społeczności](rules.html), które są częścią regulaminu. Gdy je złamiesz, możemy ukryć pseudonim i go zakazać, usunąć wynik, a w poważnych lub powtarzających się przypadkach konto. Jeśli możemy się z tobą skontaktować, podamy powód. Możesz odwołać się mailem.
 
 Konto usuniesz w każdej chwili: Ranking, „Usuń konto”. Zobacz [instrukcję](delete-account.html).
 
 ## Reklamy
 
-Wersja darmowa pokazuje reklamy Google AdMob, także pełnoekranowe między grami. Część reklam jest dobrowolna i daje nagrodę: dodatkowe ruchy, cofnięcie czasu w Uniku albo jedno życie. Życie dostajesz dopiero, gdy sieć reklamowa potwierdzi nagrodę. Reklama może być niedostępna.
+Wersja darmowa pokazuje reklamy Google AdMob, także pełnoekranowe między grami. W wersji darmowej część reklam jest dobrowolna i daje nagrodę: dodatkowe ruchy w Dziennej piątce, cofnięcie czasu w Uniku albo jedno życie. Życie dostajesz dopiero, gdy sieć reklamowa potwierdzi nagrodę. Reklama może być niedostępna.
 
 ## Club
 
-Club to opcjonalna subskrypcja. Daje życia bez limitu na poziomach, trening bez limitu, archiwum piątek, trzy darmowe pakiety ruchów dziennie w Dziennej piątce i grę bez reklam pełnoekranowych między grami. Nie daje punktów w rankingu. Dzienna piątka pozostaje darmowa.
+Club to opcjonalna subskrypcja. Daje życia bez limitu na poziomach, trening bez limitu, archiwum piątek i grę bez żadnych reklam. To, co w wersji darmowej daje reklama z nagrodą (dodatkowe ruchy w Dziennej piątce, cofnięcie w Uniku), dostajesz od razu, bez reklamy, na tych samych zasadach gry. Club nie daje punktów w rankingu. Dzienna piątka pozostaje darmowa.
 
 - Przed zakupem sklep pokazuje cenę, okres i ewentualny darmowy okres próbny. Okres próbny jest dla osób, którym przyzna go sklep, zwykle raz na osobę.
-- Subskrypcja odnawia się automatycznie, a sklep pobiera opłatę, dopóki jej nie anulujesz. Anuluj co najmniej 24 godziny przed końcem okresu lub okresu próbnego, w ustawieniach subskrypcji App Store lub Google Play. Club działa wtedy do końca opłaconego okresu.
+- Subskrypcja odnawia się automatycznie, a sklep pobiera opłatę, dopóki jej nie anulujesz. Żeby uniknąć kolejnej opłaty, anuluj przed końcem okresu lub okresu próbnego (w App Store co najmniej 24 godziny wcześniej), w ustawieniach subskrypcji App Store lub Google Play. Club działa wtedy do końca opłaconego okresu.
 - O podwyżce ceny sklep informuje z wyprzedzeniem i prosi o zgodę tam, gdzie jest wymagana.
 - „Przywróć zakupy” przywraca Club na tym samym koncie sklepu.
 - Usunięcie aplikacji ani konta rankingowego nie anuluje subskrypcji.

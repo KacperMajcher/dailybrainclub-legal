@@ -22,7 +22,7 @@ Graj samodzielnie. Nie używaj botów, przerobionej aplikacji, fałszywych wynik
 
 ## Zgłoś pseudonim lub wynik
 
-Naciśnij flagę przy pseudonimie w rankingu. Od razu przestaniesz widzieć pseudonimy tego gracza, także nowe, a on nie dowie się, kto go zgłosił. Żeby zgłosić wynik albo gdy nie masz aplikacji, napisz na kjlabs.studio@gmail.com i podaj pseudonim oraz dzień rankingu. Każde zgłoszenie czyta człowiek. Możemy zmienić lub usunąć pseudonim, usunąć wynik, a w poważnych lub powtarzających się przypadkach konto.
+Naciśnij flagę przy pseudonimie w rankingu. To wysyła zgłoszenie i blokuje tego gracza u ciebie: nie widzisz jego pseudonimów, także nowych, dopóki go nie odblokujesz (Ranking, „Zablokowani gracze”). Jego miejsce, punkty i czas zostają w tabeli. Nasza decyzja w sprawie zgłoszenia nie zmienia twojej blokady. Gracz nie dowie się, kto go zgłosił. Żeby zgłosić wynik albo gdy nie masz aplikacji, napisz na kjlabs.studio@gmail.com i podaj pseudonim oraz dzień rankingu. Każde zgłoszenie czyta człowiek. Możemy ukryć pseudonim przed wszystkimi i go zakazać, usunąć wynik, a w poważnych lub powtarzających się przypadkach konto.
 
 ## Odwołanie
 

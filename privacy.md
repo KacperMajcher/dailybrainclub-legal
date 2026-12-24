@@ -12,12 +12,14 @@ Daily Brain Club is a puzzle game made by Kacper Majcher, an individual develope
 
 ## What stays on your phone
 
-Levels, moves, times, lives, coins, medals, streak, settings and your reminder time. Reminders are created on the phone, not sent by us. Your phone's own backup (iCloud or Google) may include this data. If you delete the app without a backup, the progress is gone and we cannot restore it.
+Levels, moves, times, lives, coins, medals, streak, settings and your reminder time. Reminders are created on the phone, not sent by us. Your moves reach our server only as described under "Daily ranking". Your phone's own backup (iCloud or Google) may include this data. If you delete the app without a backup, the progress is gone and we cannot restore it.
 
 ## What the app sends without an account
 
 - **RevenueCat**, to check and restore Club: a random user ID, information about the device, system and app version, store country, Club purchases and their status, and your IP address during the connection.
-- **Google AdMob and Google's consent tool**, to show ads, limit fraud and remember your choice: your IP address and the approximate location it gives, device information, the advertising ID if you allow it, ads shown and tapped, diagnostics and your consent choices.
+- **Google AdMob and Google's consent tool**, in the free version, to show ads, limit fraud and remember your choice: your IP address and the approximate location it gives, device information, the advertising ID if you allow it, ads shown and tapped, diagnostics and your consent choices.
+
+While Club is active, the app shows no ads and requests none.
 
 We do not let RevenueCat collect advertising identifiers. Apple and Google also process data as the owners of the stores and systems you use.
 
@@ -38,9 +40,14 @@ When you sign in with Google or Apple, our server stores:
 - an account ID and, if the sign-in provider passes them, your email address, name and profile picture. The app asks Apple for neither your name nor your email. It does not show or use the name and picture,
 - the nickname you choose,
 - for each ranked game: the date, the game, your moves, time, medal and points,
-- nicknames you report, and reports about yours. We do not tell the other player who sent a report.
+- players you block: who it is, the nickname you saw then and when,
+- reports you send and reports about your nickname: who reported whom, the reported nickname, the dates and the decision. We do not tell the other player who sent a report.
 
-Other signed-in players see your nickname, place, points and time. They do not see your email, name or picture.
+Like any server, it also receives your IP address and basic information about your device when the app connects.
+
+**Games you played without an account.** The first account that joins the ranking on a phone (by choosing a nickname, or by signing in with an account that already has one) gets that day's games started there without an account. Their moves are sent to the server and they count in the ranking. Later games played without an account and games of other days stay on the phone.
+
+Other signed-in players see your nickname, place, points and time. They do not see your email, name or picture. A player who reports you stops seeing your nickname until they unblock you.
 
 The server is run for us by Supabase in Frankfurt, Germany. We use the moves to check that a result is real.
 
@@ -54,22 +61,29 @@ We keep your email address and message for as long as we need to answer, and lon
 
 ## Why we may use the data
 
-- Contract: the ranking, your account and Club.
+- Contract: the ranking, your account, your block list and Club.
 - Consent: ads and reading identifiers on your device, where the law requires consent. You can withdraw it at any time.
-- Legitimate interest: stopping cheating and abuse, security, and answering messages.
+- Legitimate interest: stopping cheating and abuse (including reports and moderation), security, and answering messages.
 - Legal duty: records the law tells us to keep.
 
 You do not have to give us any data to play. Without a sign-in there is no ranking.
 
 ## Who receives it, and transfers
 
-Supabase (server), RevenueCat (subscriptions), Google (ads, sign-in, mailbox) and Apple (sign-in, payments). Google and Apple also decide on their own how they use some of this data. These companies may process data in the United States and other countries outside the European Economic Area. Supabase and RevenueCat use the European Commission's standard contractual clauses for this. Write to us for a copy.
+Supabase (server), RevenueCat (subscriptions), Google (ads, sign-in, mailbox) and Apple (sign-in, payments). Google and Apple also decide on their own how they use some of this data. These companies may process data in the United States and other countries outside the European Economic Area. Supabase and RevenueCat use the European Commission's standard contractual clauses for this. Write to us for a copy. We share data only with companies whose terms require them to protect it at least as well as this policy does.
+
+## How we protect it
+
+The app sends data to our server only over an encrypted connection (HTTPS). Database rules let a player read only the ranking and their own data. Besides Supabase, which runs the server, only the developer can open the database.
 
 The app has no analytics or crash reporting tool of ours.
 
 ## How long
 
-- Ranking account, results and reports: until you delete the account.
+- Ranking account, nickname, results and your block list: until you delete the account. Unblocking a player removes that entry.
+- A report: until the reported player deletes their account. If you sent it and delete yours, the report stays with the nickname, dates and decision, but no longer with you.
+- A nickname we have banned: it stays on our list of forbidden words, without a link to any account.
+- Database copies: before we change the server we may copy the database to the developer's computer, to repair the server if the change goes wrong. Deleting your account does not remove your data from copies made earlier; we delete each copy within 30 days of making it.
 - Technical server logs: for the limited time set by Supabase.
 - Purchase records at RevenueCat: while we run Club, or until you ask us to delete them. Apple and Google keep payment records under their own rules.
 - Ad data: under [Google's rules](https://policies.google.com/technologies/retention).
@@ -83,7 +97,7 @@ You can delete your account in the app: Ranking, "Delete account". [Full instruc
 
 You can complain to your data protection authority. In Poland it is [Prezes UODO](https://uodo.gov.pl/en).
 
-We make no automated decisions with legal effect. The server rejects results that do not match the rules of the game. You can [appeal](rules.html).
+We make no automated decisions with legal effect. The server rejects results that do not match the rules of the game and nicknames that are not allowed. You can [appeal](rules.html).
 
 ## Children
 
