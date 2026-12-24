@@ -1,19 +1,26 @@
-# Daily Brain Club: delete your account
+# Delete your account
 
-Developer: Kacper Majcher
+Daily Brain Club, developer: Kacper Majcher · Last updated: 24 December 2026 · [Polski](pl/delete-account.html)
 
-An account only exists if you joined the daily ranking with Google or Apple sign-in.
+You have an account only if you signed in to the daily ranking with Google or Apple.
 
-## How to delete it in the app
+## In the app
 
-Open Daily Brain Club and go to Ranking. Tap "Delete account" and confirm.
+Open Ranking, tap "Delete account" and confirm. If you use Sign in with Apple on an iPhone, Apple asks you to confirm once more, so that we can break the link between the app and your Apple account. If that fails, the account is deleted anyway and you can remove the link yourself in Settings, your name, Sign in with Apple.
 
-## If you no longer have the app
+## Without the app
 
-Email kjlabs.studio@gmail.com from the address of your Google or Apple account, with the subject "Delete my account".
+Write to [kjlabs.studio@gmail.com](mailto:kjlabs.studio@gmail.com?subject=Delete%20my%20account) with the subject "Delete my account". Write from the address of the Google or Apple account you used, or give your nickname, so that we can find the account. We may ask one question to make sure it is yours. We delete it and reply within 30 days.
 
 ## What is deleted
 
-Right away: your account id, email address, nickname and all your ranking results. We keep nothing on the server after deletion.
+The account ID, the email, name and picture from the sign-in, your nickname and all ranking results. The app deletes them from our server right away.
 
-What stays: game progress saved on your own phone, until you delete the app.
+## What stays
+
+- **Progress on your phone.** To remove it, delete the app or clear its data in the phone's settings. Your phone's backup may keep a copy.
+- **Club.** Deleting the account does not cancel the subscription. Cancel it in the [App Store](https://apps.apple.com/account/subscriptions) or [Google Play](https://play.google.com/store/account/subscriptions).
+- **Purchase records.** Apple and Google keep them under their own rules. RevenueCat keeps a record without your name; write to us to have it deleted.
+- **Technical logs** of the server provider, for the limited time it sets.
+
+Deleting the app does not delete your account.

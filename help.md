@@ -1,0 +1,27 @@
+# Help
+
+Daily Brain Club · [Polski](pl/help.html)
+
+**My progress is gone.** Progress is saved on your phone. It comes back only from the phone's own backup. Signing in does not copy it to another phone.
+
+**My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. A game started before you signed in stays only on your phone.
+
+**I have no lives.** One comes back every five hours. You can also use coins, watch an ad or earn a medal in practice.
+
+**I paid and Club is off.** Check that you use the same App Store or Google Play account, then tap Profile, Settings, "Restore purchases". A pending payment turns Club on when the store confirms it.
+
+**How do I cancel Club?** In the [App Store](https://apps.apple.com/account/subscriptions) or [Google Play](https://play.google.com/store/account/subscriptions), at least 24 hours before the renewal.
+
+**I want a refund.** Ask [Apple](https://reportaproblem.apple.com) or [Google](https://support.google.com/googleplay/answer/2479637), who took the payment.
+
+**The ad did not play or I got no reward.** Ads are not always available. A life needs an ad watched to the end. Try again later.
+
+**How do I change my nickname?** Open Ranking and tap "Change nickname".
+
+**How do I report an ad?** Tap the small "i" or AdChoices icon in the corner of the ad. You can also write to us with a screenshot and the time you saw it, and we will block it.
+
+**How do I change my ad choices?** Profile, Settings, "Ad privacy". If you don't see it, the law in your region does not require the choice.
+
+**How do I delete my account?** Follow [these steps](delete-account.html).
+
+**Something else?** Write to kjlabs.studio@gmail.com with your phone model, app version and what happened. Never send passwords or card numbers.

@@ -1,11 +1,7 @@
 # Daily Brain Club
 
-Legal pages for the Daily Brain Club app.
-
-[Privacy policy](privacy)
-
-[Terms of service](terms)
-
-[Delete your account](delete-account)
+[Privacy policy](privacy.html) · [Terms of service](terms.html) · [Community rules](rules.html) · [Help](help.html) · [Delete your account](delete-account.html)
 
 Contact: kjlabs.studio@gmail.com
+
+[Polski](pl/)
