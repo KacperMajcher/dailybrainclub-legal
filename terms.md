@@ -2,7 +2,7 @@
 
 Daily Brain Club · Last updated: 24 December 2026 · [Polski](pl/terms.html)
 
-These terms are an agreement between you and Kacper Majcher, an individual developer ("we"), about the Daily Brain Club app. Contact: kjlabs.studio@gmail.com, Grodzka 1, Kraków, Poland
+These terms are an agreement between you and Kacper Majcher, an individual developer ("we"), about the Daily Brain Club app. Contact: kjlabs.studio@gmail.com
 
 By using the app you accept them. If you don't, please don't use it. If you got the app from the App Store, Apple's [standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies, and Apple's own terms cover your store account and payments. The same goes for Google Play and its terms.
 
