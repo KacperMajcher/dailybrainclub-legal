@@ -6,13 +6,17 @@ Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który 
 
 ## W skrócie
 
-- Możesz grać bez konta. Postęp zapisuje się na telefonie.
+- Możesz grać bez konta. Postęp zapisuje się wtedy tylko na telefonie.
 - Także bez konta aplikacja łączy się z usługami, które obsługują reklamy, statystyki użycia i subskrypcję Club.
-- Konto jest potrzebne tylko do rankingu dnia. Usuniesz je w aplikacji.
+- Konto jest potrzebne do rankingu dnia i do zachowania postępu przy zmianie telefonu. Usuniesz je w aplikacji.
 
 ## Co zostaje na telefonie
 
 Poziomy, ruchy, czasy, życia, monety, medale, seria, ustawienia i godzina przypomnienia. Przypomnienia tworzy telefon, my ich nie wysyłamy. Twoje ruchy trafiają na nasz serwer tylko tak, jak opisuje część „Ranking dnia”. Kopia zapasowa telefonu (iCloud lub Google) może obejmować te dane. Jeśli usuniesz aplikację bez kopii, postęp przepadnie i nie możemy go odtworzyć.
+
+## Postęp z kontem
+
+Po zalogowaniu trzymamy na naszym serwerze kopię twojego postępu, żeby szedł za kontem: poziomy, życia, monety, medale, serię, wybór gier na ścieżce i ostatnie gry dnia, razem z ruchami z kilku ostatnich dni. Postęp zdobyty bez konta przechodzi na nowe konto. Zalogowanie na konto, które ma już postęp, zastępuje go. Kopię prowadzi dla nas Supabase we Frankfurcie w Niemczech, przez aplikację możesz ją czytać tylko ty i nie służy ona do rankingu ani reklam.
 
 ## Co aplikacja wysyła bez konta
 

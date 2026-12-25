@@ -6,13 +6,17 @@ Daily Brain Club is a puzzle game made by Kacper Majcher, an individual develope
 
 ## In short
 
-- You can play without an account. Your progress is saved on your phone.
+- You can play without an account. Your progress is then saved only on your phone.
 - Even without an account the app connects to the services that handle ads, usage statistics and the Club subscription.
-- An account is only needed for the daily ranking. You can delete it in the app.
+- An account is needed for the daily ranking and to keep your progress when you change phones. You can delete it in the app.
 
 ## What stays on your phone
 
 Levels, moves, times, lives, coins, medals, streak, settings and your reminder time. Reminders are created on the phone, not sent by us. Your moves reach our server only as described under "Daily ranking". Your phone's own backup (iCloud or Google) may include this data. If you delete the app without a backup, the progress is gone and we cannot restore it.
+
+## Progress with an account
+
+When you sign in, we keep a copy of your progress on our server, so that it follows your account: levels, lives, coins, medals, streak, the games you chose for your path and your recent daily games, including the moves of the last few days. Progress you made without an account moves to a new account. Signing in to an account that already has progress replaces it. The copy is run for us by Supabase in Frankfurt, Germany, only you can read it through the app, and it is not used for the ranking or for ads.
 
 ## What the app sends without an account
 
@@ -90,6 +94,7 @@ The app has no crash reporting tool of ours.
 
 ## How long
 
+- Progress saved with your account: until you delete the account.
 - Ranking account, nickname, results and your block list: until you delete the account. Unblocking a player removes that entry.
 - A report: until the reported player deletes their account. If you sent it and delete yours, the report stays with the nickname, dates and decision, but no longer with you.
 - A nickname we have banned: it stays on our list of forbidden words, without a link to any account.
