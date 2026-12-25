@@ -94,6 +94,7 @@ Aplikacja nie ma naszego narzędzia do zgłaszania awarii.
 
 ## Jak długo
 
+- Postęp zapisany na koncie: do usunięcia konta.
 - Konto rankingowe, pseudonim, wyniki i lista zablokowanych: do usunięcia konta. Odblokowanie gracza usuwa ten wpis.
 - Zgłoszenie: do usunięcia konta przez zgłoszonego gracza. Jeśli to ty je wysłałeś i usuwasz swoje konto, zgłoszenie zostaje z pseudonimem, datami i decyzją, ale już bez ciebie.
 - Pseudonim, którego zakazaliśmy: zostaje na naszej liście zakazanych słów, bez powiązania z kontem.

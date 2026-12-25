@@ -1,6 +1,6 @@
 # Usuwanie konta
 
-Daily Brain Club, twórca: Kacper Majcher · Ostatnia zmiana: 24 grudnia 2026 · [English](../delete-account.html)
+Daily Brain Club, twórca: Kacper Majcher · Ostatnia zmiana: 25 grudnia 2026 · [English](../delete-account.html)
 
 Masz konto tylko wtedy, gdy logujesz się do rankingu dnia przez Google lub Apple.
 
@@ -14,7 +14,7 @@ Napisz na [kjlabs.studio@gmail.com](mailto:kjlabs.studio@gmail.com?subject=Usu%C
 
 ## Co usuwamy
 
-Identyfikator konta, e-mail, imię i zdjęcie z logowania, pseudonim, wszystkie wyniki w rankingu, twoją listę zablokowanych, blokady, które inni nałożyli na ciebie, i zgłoszenia twojego pseudonimu. Aplikacja usuwa je z naszego serwera od razu.
+Identyfikator konta, e-mail, imię i zdjęcie z logowania, pseudonim, wszystkie wyniki w rankingu, zapisaną kopię postępu, twoją listę zablokowanych, blokady, które inni nałożyli na ciebie, i zgłoszenia twojego pseudonimu. Aplikacja usuwa je z naszego serwera od razu.
 
 ## Co zostaje
 

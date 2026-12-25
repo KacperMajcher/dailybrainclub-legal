@@ -1,6 +1,6 @@
 # Delete your account
 
-Daily Brain Club, developer: Kacper Majcher · Last updated: 24 December 2026 · [Polski](pl/delete-account.html)
+Daily Brain Club, developer: Kacper Majcher · Last updated: 25 December 2026 · [Polski](pl/delete-account.html)
 
 You have an account only if you signed in to the daily ranking with Google or Apple.
 
@@ -14,7 +14,7 @@ Write to [kjlabs.studio@gmail.com](mailto:kjlabs.studio@gmail.com?subject=Delete
 
 ## What is deleted
 
-The account ID, the email, name and picture from the sign-in, your nickname, all ranking results, your block list, other players' blocks of you and reports about your nickname. The app deletes them from our server right away.
+The account ID, the email, name and picture from the sign-in, your nickname, all ranking results, the saved copy of your progress, your block list, other players' blocks of you and reports about your nickname. The app deletes them from our server right away.
 
 ## What stays
 

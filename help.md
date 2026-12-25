@@ -2,7 +2,7 @@
 
 Daily Brain Club · [Polski](pl/help.html)
 
-**My progress is gone.** Progress is saved on your phone. It comes back only from the phone's own backup. Signing in does not copy it to another phone.
+**My progress is gone.** Without an account, progress is saved only on your phone. With an account, sign in again and it comes back, also on another phone. After signing out you start from zero; your progress stays with the account.
 
 **My result is not in the ranking.** Sign in and choose a nickname first, then open Ranking with the internet on. Results can be sent for a short time after their day, up to about two days. 
 

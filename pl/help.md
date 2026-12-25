@@ -2,7 +2,7 @@
 
 Daily Brain Club · [English](../help.html)
 
-**Mój postęp zniknął.** Postęp zapisuje się na telefonie. Wróci tylko z kopii zapasowej telefonu. Logowanie nie przenosi go na inny telefon.
+**Mój postęp zniknął.** Bez konta postęp zapisuje się tylko na telefonie. Z kontem zaloguj się ponownie, a wróci, także na innym telefonie. Po wylogowaniu zaczynasz od zera, a postęp zostaje na koncie.
 
 **Nie widzę wyniku w rankingu.** Najpierw zaloguj się i wybierz pseudonim, potem otwórz Ranking z włączonym internetem. Wynik można wysłać jeszcze krótko po danym dniu, do około dwóch dni. 
 
