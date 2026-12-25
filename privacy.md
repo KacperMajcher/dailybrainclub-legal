@@ -1,13 +1,13 @@
 # Privacy policy
 
-Daily Brain Club · Last updated: 24 December 2026 · [Polski](pl/privacy.html)
+Daily Brain Club · Last updated: 25 December 2026 · [Polski](pl/privacy.html)
 
 Daily Brain Club is a puzzle game made by Kacper Majcher, an individual developer, who is responsible for your data (the controller). Contact: kjlabs.studio@gmail.com
 
 ## In short
 
 - You can play without an account. Your progress is saved on your phone.
-- Even without an account the app connects to the services that handle ads and the Club subscription.
+- Even without an account the app connects to the services that handle ads, usage statistics and the Club subscription.
 - An account is only needed for the daily ranking. You can delete it in the app.
 
 ## What stays on your phone
@@ -19,17 +19,27 @@ Levels, moves, times, lives, coins, medals, streak, settings and your reminder t
 - **RevenueCat**, to check and restore Club: a random user ID, information about the device, system and app version, store country, Club purchases and their status, and your IP address during the connection.
 - **Google AdMob and Google's consent tool**, in the free version, to show ads, limit fraud and remember your choice: your IP address and the approximate location it gives, device information, the advertising ID if you allow it, ads shown and tapped, diagnostics and your consent choices.
 
-While Club is active, the app shows no ads and requests none.
+While Club is active, the app shows no ads and requests none. It still contacts Google's consent tool, because the choice also covers usage statistics.
 
 We do not let RevenueCat collect advertising identifiers. Apple and Google also process data as the owners of the stores and systems you use.
 
+## Usage statistics
+
+We use **Google Analytics for Firebase** to see which games people finish and where they stop.
+
+- **What is sent:** that a game started or ended (which game and mode, level, difficulty, result, medal, moves, time, whether extra moves were used), that a tutorial was started, finished or skipped, that an offer or an ad was shown and what you did with it, sign-in, joining the ranking and deleting the account, sharing, rating, recommending and turning reminders on or off, whether you are in Club (yes or no) and your range of levels on the path.
+- **What Google adds by itself:** a random ID of this installation, information about the device, system and app, the approximate location worked out from your IP address, how long the app is used and in-app purchases.
+- **What is never sent:** your name, email address, nickname, account ID or advertising ID, and nothing you type. We do not use these statistics for ads.
+
+In the European Economic Area, the UK and Switzerland nothing is sent until you agree. You can change your choice in Profile, Settings, "Privacy settings". Google keeps the data about single events for up to 14 months.
+
 ## Ads and your choice
 
-In the European Economic Area, the UK and Switzerland the app asks for your consent before it requests ads. On an iPhone the system also asks before an app may track you. If you refuse, the game works the same; you may see less relevant ads or no ads. You can change your choice in Profile, Settings, "Ad privacy", and on an iPhone also in Settings, Privacy & Security, Tracking.
+In the European Economic Area, the UK and Switzerland the app asks for your consent before it requests ads. On an iPhone the system also asks before an app may track you. If you refuse, the game works the same; you may see less relevant ads or no ads. You can change your choice in Profile, Settings, "Privacy settings", and on an iPhone also in Settings, Privacy & Security, Tracking.
 
 Before you answer, the app contacts only RevenueCat and Google's consent form (with its fonts) and requests no ads. If you refuse, the app still asks Google for limited ads, which do not use your advertising ID or an ad profile. Google still receives your IP address then.
 
-We do not sell your data for money. Some US state laws treat personalised advertising as "selling" or "sharing" data. Where those laws apply, you can opt out in Profile, Settings, "Ad privacy".
+We do not sell your data for money. Some US state laws treat personalised advertising as "selling" or "sharing" data. Where those laws apply, you can opt out in Profile, Settings, "Privacy settings".
 
 Google's explanation: [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
@@ -62,7 +72,7 @@ We keep your email address and message for as long as we need to answer, and lon
 ## Why we may use the data
 
 - Contract: the ranking, your account, your block list and Club.
-- Consent: ads and reading identifiers on your device, where the law requires consent. You can withdraw it at any time.
+- Consent: ads, usage statistics and reading identifiers on your device, where the law requires consent. You can withdraw it at any time.
 - Legitimate interest: stopping cheating and abuse (including reports and moderation), security, and answering messages.
 - Legal duty: records the law tells us to keep.
 
@@ -70,13 +80,13 @@ You do not have to give us any data to play. Without a sign-in there is no ranki
 
 ## Who receives it, and transfers
 
-Supabase (server), RevenueCat (subscriptions), Google (ads, sign-in, mailbox) and Apple (sign-in, payments). Google and Apple also decide on their own how they use some of this data. These companies may process data in the United States and other countries outside the European Economic Area. Supabase and RevenueCat use the European Commission's standard contractual clauses for this. Write to us for a copy. We share data only with companies whose terms require them to protect it at least as well as this policy does.
+Supabase (server), RevenueCat (subscriptions), Google (ads, usage statistics, sign-in, mailbox) and Apple (sign-in, payments). Google and Apple also decide on their own how they use some of this data. These companies may process data in the United States and other countries outside the European Economic Area. Supabase and RevenueCat use the European Commission's standard contractual clauses for this. Write to us for a copy. We share data only with companies whose terms require them to protect it at least as well as this policy does.
 
 ## How we protect it
 
 The app sends data to our server only over an encrypted connection (HTTPS). Database rules let a player read only the ranking and their own data. Besides Supabase, which runs the server, only the developer can open the database.
 
-The app has no analytics or crash reporting tool of ours.
+The app has no crash reporting tool of ours.
 
 ## How long
 
@@ -86,6 +96,7 @@ The app has no analytics or crash reporting tool of ours.
 - Database copies: before we change the server we may copy the database to the developer's computer, to repair the server if the change goes wrong. Deleting your account does not remove your data from copies made earlier; we delete each copy within 30 days of making it.
 - Technical server logs: for the limited time set by Supabase.
 - Purchase records at RevenueCat: while we run Club, or until you ask us to delete them. Apple and Google keep payment records under their own rules.
+- Usage statistics: data about single events for up to 14 months. Totals that cannot be traced to you may stay longer.
 - Ad data: under [Google's rules](https://policies.google.com/technologies/retention).
 - Data on your phone: until you delete the app or clear its data.
 

@@ -1,13 +1,13 @@
 # Polityka prywatności
 
-Daily Brain Club · Ostatnia zmiana: 24 grudnia 2026 · [English](../privacy.html)
+Daily Brain Club · Ostatnia zmiana: 25 grudnia 2026 · [English](../privacy.html)
 
 Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który odpowiada za twoje dane (administrator). Kontakt: kjlabs.studio@gmail.com
 
 ## W skrócie
 
 - Możesz grać bez konta. Postęp zapisuje się na telefonie.
-- Także bez konta aplikacja łączy się z usługami, które obsługują reklamy i subskrypcję Club.
+- Także bez konta aplikacja łączy się z usługami, które obsługują reklamy, statystyki użycia i subskrypcję Club.
 - Konto jest potrzebne tylko do rankingu dnia. Usuniesz je w aplikacji.
 
 ## Co zostaje na telefonie
@@ -19,17 +19,27 @@ Poziomy, ruchy, czasy, życia, monety, medale, seria, ustawienia i godzina przyp
 - **RevenueCat**, żeby sprawdzić i przywrócić Club: losowy identyfikator użytkownika, dane o urządzeniu, wersja systemu i aplikacji, kraj sklepu, zakupy Club i ich stan oraz adres IP podczas połączenia.
 - **Google AdMob i narzędzie zgód Google**, w wersji darmowej, żeby pokazywać reklamy, ograniczać oszustwa i pamiętać twój wybór: adres IP i wynikająca z niego przybliżona lokalizacja, dane o urządzeniu, identyfikator reklamowy, jeśli na to pozwolisz, wyświetlone i kliknięte reklamy, diagnostyka i twoje decyzje o zgodzie.
 
-Gdy Club jest aktywny, aplikacja nie pokazuje reklam i o żadne nie prosi.
+Gdy Club jest aktywny, aplikacja nie pokazuje reklam i o żadne nie prosi. Z narzędziem zgód Google nadal się łączy, bo zgoda dotyczy też statystyk użycia.
 
 Nie pozwalamy RevenueCat zbierać identyfikatorów reklamowych. Apple i Google przetwarzają też dane jako właściciele sklepów i systemów, z których korzystasz.
 
+## Statystyki użycia
+
+Używamy **Google Analytics for Firebase**, żeby widzieć, które gry ludzie kończą i gdzie przerywają.
+
+- **Co wysyłamy:** rozpoczęcie i zakończenie gry (jaka gra i tryb, poziom, trudność, wynik, medal, ruchy, czas, czy były dodatkowe ruchy), rozpoczęcie, ukończenie albo pominięcie samouczka, pokazanie oferty lub reklamy i to, co z nią zrobiłeś, logowanie, dołączenie do rankingu i usunięcie konta, udostępnienie, ocenę, polecenie oraz włączenie i wyłączenie przypomnień, czy masz Club (tak lub nie) i przedział poziomu na ścieżce.
+- **Co Google dodaje samo:** losowy identyfikator tej instalacji, informacje o urządzeniu, systemie i aplikacji, przybliżoną lokalizację wyliczoną z adresu IP, czas korzystania z aplikacji i zakupy w aplikacji.
+- **Czego nigdy nie wysyłamy:** imienia, adresu e-mail, pseudonimu, identyfikatora konta ani identyfikatora reklamowego, ani niczego, co wpisujesz. Nie używamy tych statystyk do reklam.
+
+W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii nic nie jest wysyłane, dopóki się nie zgodzisz. Wybór zmienisz w Profilu, w Ustawieniach, „Ustawienia prywatności”. Dane o pojedynczych zdarzeniach Google przechowuje do 14 miesięcy.
+
 ## Reklamy i twój wybór
 
-W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii aplikacja pyta o zgodę, zanim poprosi o reklamy. Na iPhonie także system pyta, zanim aplikacja będzie mogła cię śledzić. Jeśli odmówisz, gra działa tak samo; reklamy mogą być mniej dopasowane albo może ich nie być. Wybór zmienisz w Profilu, Ustawienia, „Prywatność reklam”, a na iPhonie także w Ustawienia, Prywatność i ochrona, Śledzenie.
+W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii aplikacja pyta o zgodę, zanim poprosi o reklamy. Na iPhonie także system pyta, zanim aplikacja będzie mogła cię śledzić. Jeśli odmówisz, gra działa tak samo; reklamy mogą być mniej dopasowane albo może ich nie być. Wybór zmienisz w Profilu, Ustawienia, „Ustawienia prywatności”, a na iPhonie także w Ustawienia, Prywatność i ochrona, Śledzenie.
 
 Zanim odpowiesz, aplikacja łączy się tylko z RevenueCat i formularzem zgody Google (razem z jego czcionkami) i nie prosi o reklamy. Jeśli odmówisz, nadal prosi Google o ograniczone reklamy, które nie korzystają z identyfikatora reklamowego ani profilu reklamowego. Google dostaje wtedy nadal twój adres IP.
 
-Nie sprzedajemy twoich danych za pieniądze. Przepisy niektórych stanów USA uznają reklamy spersonalizowane za „sprzedaż” lub „udostępnianie” danych. Tam, gdzie obowiązują, możesz się temu sprzeciwić w Profilu, Ustawienia, „Prywatność reklam”.
+Nie sprzedajemy twoich danych za pieniądze. Przepisy niektórych stanów USA uznają reklamy spersonalizowane za „sprzedaż” lub „udostępnianie” danych. Tam, gdzie obowiązują, możesz się temu sprzeciwić w Profilu, Ustawienia, „Ustawienia prywatności”.
 
 Wyjaśnienie Google: [jak Google używa informacji z aplikacji, które korzystają z jego usług](https://policies.google.com/technologies/partner-sites?hl=pl).
 
@@ -62,7 +72,7 @@ Adres e-mail i wiadomość przechowujemy tak długo, jak trzeba, żeby odpowiedz
 ## Dlaczego możemy używać danych
 
 - Umowa: ranking, konto, lista zablokowanych i Club.
-- Zgoda: reklamy i odczyt identyfikatorów z urządzenia tam, gdzie prawo wymaga zgody. Możesz ją wycofać w każdej chwili.
+- Zgoda: reklamy, statystyki użycia i odczyt identyfikatorów z urządzenia tam, gdzie prawo wymaga zgody. Możesz ją wycofać w każdej chwili.
 - Uzasadniony interes: ograniczanie oszustw i nadużyć (w tym zgłoszenia i moderacja), bezpieczeństwo i odpowiedzi na wiadomości.
 - Obowiązek prawny: zapisy, które każe przechowywać prawo.
 
@@ -70,13 +80,13 @@ Adres e-mail i wiadomość przechowujemy tak długo, jak trzeba, żeby odpowiedz
 
 ## Kto dostaje dane i dokąd trafiają
 
-Supabase (serwer), RevenueCat (subskrypcje), Google (reklamy, logowanie, skrzynka) i Apple (logowanie, płatności). O użyciu części danych Google i Apple decydują samodzielnie. Te firmy mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach poza Europejskim Obszarem Gospodarczym. Supabase i RevenueCat stosują do tego standardowe klauzule umowne Komisji Europejskiej. Napisz do nas, jeśli chcesz dostać ich kopię. Przekazujemy dane tylko firmom, których warunki wymagają ochrony co najmniej takiej jak w tej polityce.
+Supabase (serwer), RevenueCat (subskrypcje), Google (reklamy, statystyki użycia, logowanie, skrzynka) i Apple (logowanie, płatności). O użyciu części danych Google i Apple decydują samodzielnie. Te firmy mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach poza Europejskim Obszarem Gospodarczym. Supabase i RevenueCat stosują do tego standardowe klauzule umowne Komisji Europejskiej. Napisz do nas, jeśli chcesz dostać ich kopię. Przekazujemy dane tylko firmom, których warunki wymagają ochrony co najmniej takiej jak w tej polityce.
 
 ## Jak je chronimy
 
 Aplikacja wysyła dane na nasz serwer tylko przez szyfrowane połączenie (HTTPS). Reguły bazy pozwalają graczowi czytać tylko ranking i własne dane. Poza Supabase, które prowadzi serwer, bazę może otworzyć tylko twórca aplikacji.
 
-Aplikacja nie ma naszej analityki ani narzędzia do zgłaszania awarii.
+Aplikacja nie ma naszego narzędzia do zgłaszania awarii.
 
 ## Jak długo
 
@@ -86,6 +96,7 @@ Aplikacja nie ma naszej analityki ani narzędzia do zgłaszania awarii.
 - Kopie bazy: przed zmianą na serwerze możemy skopiować bazę na komputer twórcy, żeby naprawić serwer, gdyby zmiana się nie powiodła. Usunięcie konta nie usuwa twoich danych z wcześniej zrobionych kopii; każdą kopię kasujemy w ciągu 30 dni od jej zrobienia.
 - Techniczne logi serwera: przez ograniczony czas ustalony przez Supabase.
 - Zapisy zakupów w RevenueCat: dopóki prowadzimy Club albo dopóki nie poprosisz o ich usunięcie. Apple i Google przechowują zapisy płatności według własnych zasad.
+- Statystyki użycia: dane o pojedynczych zdarzeniach do 14 miesięcy. Zestawienia, których nie da się powiązać z tobą, mogą zostać dłużej.
 - Dane reklamowe: według [zasad Google](https://policies.google.com/technologies/retention?hl=pl).
 - Dane na telefonie: do usunięcia aplikacji albo wyczyszczenia jej danych.
 
