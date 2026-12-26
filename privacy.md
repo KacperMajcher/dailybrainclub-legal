@@ -1,6 +1,6 @@
 # Privacy policy
 
-Daily Brain Club · Last updated: 25 December 2026 · [Polski](pl/privacy.html)
+Daily Brain Club · Last updated: 26 December 2026 · [Polski](pl/privacy.html)
 
 Daily Brain Club is a puzzle game made by Kacper Majcher, an individual developer, who is responsible for your data (the controller). Contact: kjlabs.studio@gmail.com
 
@@ -17,6 +17,10 @@ Levels, moves, times, lives, coins, medals, streak, settings and your reminder t
 ## Progress with an account
 
 When you sign in, we keep a copy of your progress on our server, so that it follows your account: levels, lives, coins, medals, streak, the games you chose for your path and your recent daily games, including the moves of the last few days. Progress you made without an account moves to a new account. Signing in to an account that already has progress replaces it. The copy is run for us by Supabase in Frankfurt, Germany, only you can read it through the app, and it is not used for the ranking or for ads.
+
+## Free Club day
+
+When you are signed in and take the free day of Club, our server stores the time you took it with your account, so that each account gets it once. It is deleted when you delete the account.
 
 ## What the app sends without an account
 

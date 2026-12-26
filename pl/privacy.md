@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-Daily Brain Club · Ostatnia zmiana: 25 grudnia 2026 · [English](../privacy.html)
+Daily Brain Club · Ostatnia zmiana: 26 grudnia 2026 · [English](../privacy.html)
 
 Daily Brain Club to gra logiczna Kacpra Majchera, niezależnego twórcy, który odpowiada za twoje dane (administrator). Kontakt: kjlabs.studio@gmail.com
 
@@ -17,6 +17,10 @@ Poziomy, ruchy, czasy, życia, monety, medale, seria, ustawienia i godzina przyp
 ## Postęp z kontem
 
 Po zalogowaniu trzymamy na naszym serwerze kopię twojego postępu, żeby szedł za kontem: poziomy, życia, monety, medale, serię, wybór gier na ścieżce i ostatnie gry dnia, razem z ruchami z kilku ostatnich dni. Postęp zdobyty bez konta przechodzi na nowe konto. Zalogowanie na konto, które ma już postęp, zastępuje go. Kopię prowadzi dla nas Supabase we Frankfurcie w Niemczech, przez aplikację możesz ją czytać tylko ty i nie służy ona do rankingu ani reklam.
+
+## Darmowy dzień Club
+
+Gdy po zalogowaniu odbierasz darmowy dzień Club, nasz serwer zapisuje przy twoim koncie godzinę odbioru, żeby każde konto dostało go tylko raz. Ta informacja znika, gdy usuniesz konto.
 
 ## Co aplikacja wysyła bez konta
 
